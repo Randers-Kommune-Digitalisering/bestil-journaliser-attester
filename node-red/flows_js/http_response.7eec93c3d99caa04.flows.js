@@ -6,7 +6,7 @@ const Node = {
   "statusCode": "200",
   "headers": {},
   "x": 1280,
-  "y": 1100,
+  "y": 1280,
   "wires": []
 }
 

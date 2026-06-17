@@ -3,7 +3,7 @@ const Node = {
   "type": "junction",
   "z": "7d7cd8fb8a9dbe4e",
   "x": 1020,
-  "y": 960,
+  "y": 1140,
   "wires": [
     [
       "15158f8bb05ac8df"
